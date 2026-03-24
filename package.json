@@ -1,0 +1,14 @@
+{
+  "name": "miro-game",
+  "version": "1.0.0",
+  "description": "미로찾기 웹게임 - Vanilla JS + Canvas API",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "vite-plugin-singlefile": "^2.0.0"
+  }
+}

@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0a0f;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+#app {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game-canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* Overlay for title/clear screens */
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+/* HUD */
+.hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 5;
+  pointer-events: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.hud.hidden {
+  display: none;
+}
+
+.hint-btn {
+  pointer-events: all;
+  background: rgba(255, 200, 0, 0.2);
+  border: 1px solid rgba(255, 200, 0, 0.5);
+  color: #ffc800;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.hint-btn:hover {
+  background: rgba(255, 200, 0, 0.4);
+}
+
+/* Title / Clear screen card */
+.screen-card {
+  background: rgba(20, 20, 35, 0.97);
+  border: 1px solid rgba(100, 100, 180, 0.3);
+  border-radius: 12px;
+  padding: 40px 48px;
+  text-align: center;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+}
+
+.screen-card h1 {
+  font-size: 2.2rem;
+  color: #a0b4ff;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.screen-card h2 {
+  font-size: 1.6rem;
+  color: #a0b4ff;
+  margin-bottom: 16px;
+}
+
+.screen-card p {
+  color: #888;
+  margin-bottom: 28px;
+  font-size: 0.9rem;
+}
+
+.screen-card .stat {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.screen-card .stat-label {
+  color: #888;
+}
+
+.screen-card .stat-value {
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+.screen-card .stars {
+  font-size: 1.6rem;
+  margin: 16px 0;
+  letter-spacing: 4px;
+}
+
+/* Difficulty select */
+.difficulty-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.diff-btn {
+  background: rgba(60, 60, 100, 0.4);
+  border: 1px solid rgba(100, 100, 180, 0.4);
+  color: #c0c8ff;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.diff-btn:hover, .diff-btn.active {
+  background: rgba(80, 80, 160, 0.7);
+  border-color: rgba(140, 140, 220, 0.8);
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(135deg, #4a6cf7, #7a4cf7);
+  color: #fff;
+  border: none;
+  padding: 12px 36px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-block;
+  background: rgba(60, 60, 100, 0.4);
+  color: #c0c8ff;
+  border: 1px solid rgba(100, 100, 180, 0.4);
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.btn-secondary:hover {
+  background: rgba(80, 80, 140, 0.6);
+}
+
+.best-records {
+  margin-top: 20px;
+  text-align: left;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.best-records h3 {
+  color: #888;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+}

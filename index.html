@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0" />
+    <title>미로찾기</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="overlay"></div>
+      <div id="hud" class="hud hidden">
+        <span id="hud-level">레벨 1</span>
+        <span id="hud-timer">00:00</span>
+        <span id="hud-moves">이동: 0</span>
+        <button id="hud-hint" class="hint-btn">힌트</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
